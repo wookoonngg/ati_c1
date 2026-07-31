@@ -1,0 +1,7 @@
+[
+  { "Module": "WTR",      "Category": "MOTION", "MessageContains": "timeout",     "Code": "WTR-MOT-001", "Alid": 1001 },
+  { "Module": "WTR",      "Category": "MOTION", "MessageContains": "overcurrent", "Code": "WTR-MOT-002", "Alid": 1002 },
+  { "Module": "Aligner",  "Category": "VISION",  "MessageContains": "notch",       "Code": "ALN-VIS-001", "Alid": 2001 },
+  { "Module": "Loadport", "Category": "MAPPING", "MessageContains": "slot",        "Code": "LP-MAP-001",  "Alid": 3001 },
+  { "Module": "ICS",      "Category": "MEMORY",  "MessageContains": "outofmemory", "Code": "ICS-MEM-001", "Alid": 4001 }
+]
