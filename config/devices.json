@@ -1,0 +1,4 @@
+[
+  { "Id": "AlignerAxis", "DeviceType": "Axis",   "Mode": "Mock" },
+  { "Id": "WaferCamera",  "DeviceType": "Camera", "Mode": "Mock" }
+]

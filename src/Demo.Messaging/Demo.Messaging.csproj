@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Demo.Messaging</RootNamespace>
+  </PropertyGroup>
+
+  <!--
+    기본 빌드(dotnet build)는 RabbitMQ.Client 패키지 없이도 InMemoryTransport 만으로 컴파일된다.
+    실제 RabbitMQ 브로커를 붙여서 진짜 프로세스 간 통신을 시연하고 싶다면:
+      1) dotnet add package RabbitMQ.Client
+      2) dotnet build -p:UseRabbitMq=true
+    로 빌드하면 RabbitMqTransport.cs 가 컴파일에 포함된다.
+  -->
+  <ItemGroup Condition="'$(UseRabbitMq)' != 'true'">
+    <Compile Remove="RabbitMqTransport.cs" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(UseRabbitMq)' == 'true'">
+    <PackageReference Include="RabbitMQ.Client" Version="6.8.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Demo.Contracts\Demo.Contracts.csproj" />
+  </ItemGroup>
+
+</Project>

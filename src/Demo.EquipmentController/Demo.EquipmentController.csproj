@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Demo.EquipmentController</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(UseRabbitMq)' == 'true'">
+    <PackageReference Include="RabbitMQ.Client" Version="6.8.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Demo.Contracts\Demo.Contracts.csproj" />
+    <ProjectReference Include="..\Demo.Messaging\Demo.Messaging.csproj" />
+    <ProjectReference Include="..\Demo.HardwareLayer\Demo.HardwareLayer.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="Alarm\alarms.json" CopyToOutputDirectory="PreserveNewest" Link="alarms.json" />
+    <None Include="..\..\config\devices.json" CopyToOutputDirectory="PreserveNewest" Link="devices.json" />
+    <None Include="..\..\config\devices.remote.json" CopyToOutputDirectory="PreserveNewest" Link="devices.remote.json" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,4 @@
+[
+  { "Id": "AlignerAxis", "DeviceType": "Axis",   "Mode": "RemoteRpc", "ServerId": "MachineAgent-1" },
+  { "Id": "WaferCamera",  "DeviceType": "Camera", "Mode": "RemoteRpc", "ServerId": "MachineAgent-1" }
+]

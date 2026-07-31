@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Demo.Contracts": {
+      "commandName": "Project",
+      "remoteDebugEnabled": true
+    }
+  }
+}
